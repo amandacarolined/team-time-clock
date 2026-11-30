@@ -1,6 +1,6 @@
 # Ponto da Equipe
 
-App de registro de ponto feito com Google Apps Script e Google Planilhas. Projeto idealizado por mim e desenvolvido com assistência de IA.
+App de registro de ponto feito com Google Apps Script e Google Planilhas. Projeto idealizado por mim e desenvolvido com assistência do Claude Code.
 
 ## Funcionalidades
 
